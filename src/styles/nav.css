@@ -1,0 +1,57 @@
+.navbar { 
+  display:flex; 
+  justify-content:space-between; 
+  align-items:center; 
+  background:#fff; 
+  padding:10px 20px; 
+  box-shadow:0 4px 12px rgba(0,0,0,0.15); 
+  position:sticky; 
+  top:0; 
+  z-index:100; 
+  flex-wrap:wrap;
+  animation: slideDown 0.5s ease-out;
+}
+
+.navbar .logo { 
+  font-size:20px; 
+  font-weight:bold; 
+  color:#007bff;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.navbar ul { 
+  list-style:none; 
+  display:flex; 
+  gap:15px; 
+  margin:0; 
+  padding:0; 
+  flex-wrap:wrap; 
+}
+
+.navbar ul li { 
+  display:flex; 
+  align-items:center; 
+  cursor:pointer; 
+  padding:8px 12px; 
+  border-radius:6px; 
+  transition:all 0.3s ease; 
+  font-size:14px;
+  animation: fadeInRight 0.6s ease-out backwards;
+}
+
+.navbar ul li:nth-child(1) { animation-delay: 0.1s; }
+.navbar ul li:nth-child(2) { animation-delay: 0.2s; }
+.navbar ul li:nth-child(3) { animation-delay: 0.3s; }
+.navbar ul li:nth-child(4) { animation-delay: 0.4s; }
+.navbar ul li:nth-child(5) { animation-delay: 0.5s; }
+.navbar ul li:nth-child(6) { animation-delay: 0.6s; }
+
+.navbar ul li:hover { 
+  background:linear-gradient(135deg,#007bff,#00d4ff); 
+  color:white; 
+  transform:scale(1.05); 
+}
+
+.navbar ul li.active { background:#007bff; color:white; }
+.navbar ul li i { margin-right:6px; transition: transform 0.3s ease; }
+.navbar ul li:hover i { transform: rotate(360deg); }
